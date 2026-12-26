@@ -8,3 +8,5 @@
 - To help you better understand APIs, it's important to know how they can transfer data from one tool to another. It allows the two software programs to communicate with each other through an intermediary layer data exchange
 # raw 
 - Raw allows you to save the source code to the web, and then you can use loadstring, for example, ```loadstring(game:HttpGet("url"))()``` Websites that can be used directly include GitHub and pastefy 
+# Besides
+- I would suggest some AI tools that help you write code conveniently, such as Grok, DeepSeek, Claude, etc.
